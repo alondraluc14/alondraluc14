@@ -18,8 +18,6 @@
 
 
 
-## 
-
 ## Certifications
 
 ###### CompTIA Security+ 
